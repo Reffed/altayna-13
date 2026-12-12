@@ -1,0 +1,4 @@
+/* Вариант 13 «Кайчи и хребет»: фото бренда. как №8: тёмный сказ, Чуйский хребет под тучами */
+.hero .bg { background-image: url(../img/photo/chuya-clouds.webp); background-position: center 60%; }
+.panorama .pbg { background-image: url(../img/photo/emerald-lake.webp); }
+.hero8 .bg { background-position: center 30%; filter: saturate(.9) brightness(.62); }
